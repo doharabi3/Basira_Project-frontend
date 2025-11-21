@@ -1,0 +1,36 @@
+BASIRA PROJECT - FILE LIST
+======================================================================
+
+Copy code from artifacts in this order:
+
+ 1. frontend/package.json
+ 2. frontend/tsconfig.json
+ 3. frontend/tsconfig.node.json
+ 4. frontend/vite.config.ts
+ 5. frontend/tailwind.config.js
+ 6. frontend/postcss.config.js
+ 7. frontend/.eslintrc.cjs
+ 8. frontend/index.html
+ 9. frontend/.env.template
+10. frontend/.gitignore
+11. frontend/src/index.css
+12. frontend/src/main.tsx
+13. frontend/src/App.tsx
+14. frontend/src/types/index.ts
+15. frontend/src/lib/firebase.ts
+16. frontend/src/components/ErrorBoundary.tsx
+17. frontend/src/components/LoadingSpinner.tsx
+18. frontend/src/components/ProtectedRoute.tsx
+19. frontend/src/components/Toaster.tsx
+20. frontend/src/context/AuthContext.tsx
+21. frontend/src/layouts/MainLayout.tsx
+22. frontend/src/routes/HomePage.tsx
+23. frontend/src/routes/LoginPage.tsx
+24. frontend/src/routes/ProfilePage.tsx
+25. frontend/src/routes/LessonsPage.tsx
+26. frontend/src/routes/RecordingPage.tsx
+27. frontend/src/routes/FeedbackPage.tsx
+28. frontend/src/routes/ProgressPage.tsx
+29. frontend/src/routes/SettingsPage.tsx
+30. frontend/src/routes/LiveSessionPage.tsx
+31. frontend/src/routes/PalestinePage.tsx
